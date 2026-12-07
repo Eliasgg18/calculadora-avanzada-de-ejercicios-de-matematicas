@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de ejercicios de matemáticas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="contenedor">
+    <header>
+      <h1>📐 Calculadora de ejercicios de matemáticas</h1>
+      <p class="subtitulo">Elige un ejercicio, escribe los datos y mira el procedimiento.</p>
+    </header>
+
+    <form id="formulario" novalidate>
+      <label for="ejercicio">Ejercicio</label>
+      <select id="ejercicio"></select>
+
+      <p id="descripcion" class="descripcion"></p>
+
+      <div id="campos" class="campos"></div>
+
+      <div class="botones">
+        <button type="submit" class="calcular">Calcular</button>
+        <button type="button" id="limpiar" class="limpiar">Limpiar</button>
+      </div>
+    </form>
+
+    <section id="resultado" class="resultado" aria-live="polite"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
